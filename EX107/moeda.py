@@ -1,0 +1,12 @@
+def aumentar (v, p):
+    res = v + (v * p / 100)
+    return res
+def diminuir(v, p):
+    res = v - (v * p / 100)
+    return res
+def dobro(v):
+    res = v * 2
+    return res
+def metade(v):
+    res = v / 2
+    return res
